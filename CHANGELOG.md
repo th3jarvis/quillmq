@@ -32,5 +32,5 @@ adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 - Docker image and compose file.
 - Examples for every pattern, including a self-contained `demo_all.py`.
 
-[Unreleased]: https://github.com/bha6kar/quillmq/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/bha6kar/quillmq/releases/tag/v0.1.0
+[Unreleased]: https://github.com/th3jarvis/quillmq/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/th3jarvis/quillmq/releases/tag/v0.1.0

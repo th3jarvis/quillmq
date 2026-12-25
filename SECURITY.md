@@ -8,7 +8,7 @@ QuillMQ is pre-1.0. Security fixes are applied to the latest released version.
 
 Please do not open a public issue for security problems.
 
-Report privately using GitHub's ["Report a vulnerability"](https://github.com/bha6kar/quillmq/security/advisories/new)
+Report privately using GitHub's ["Report a vulnerability"](https://github.com/th3jarvis/quillmq/security/advisories/new)
 flow, or email bha6kar@gmail.com. Include a description, reproduction steps, and
 the affected version. You can expect an acknowledgement within a few days.
 
