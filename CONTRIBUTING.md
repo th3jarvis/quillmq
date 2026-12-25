@@ -7,7 +7,7 @@ so contributions that keep it lean and well-tested are very welcome.
 
 QuillMQ uses [uv](https://docs.astral.sh/uv/) for all tooling.
 
-    git clone https://github.com/bha6kar/quillmq
+    git clone https://github.com/th3jarvis/quillmq
     cd quillmq
     uv sync --extra dev
 

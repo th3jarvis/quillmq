@@ -31,9 +31,9 @@ classifiers = [
 dependencies = ["aiosqlite>=0.19", "msgspec>=0.18"]
 
 [project.urls]
-Homepage = "https://github.com/bha6kar/quillmq"
-Repository = "https://github.com/bha6kar/quillmq"
-Issues = "https://github.com/bha6kar/quillmq/issues"
+Homepage = "https://github.com/th3jarvis/quillmq"
+Repository = "https://github.com/th3jarvis/quillmq"
+Issues = "https://github.com/th3jarvis/quillmq/issues"
 
 [project.scripts]
 quillmq = "quillmq.cli:main"

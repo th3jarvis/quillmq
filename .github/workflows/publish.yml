@@ -3,7 +3,7 @@ name: Publish to PyPI
 # Publishes when you push a version tag (vX.Y.Z) or create a GitHub Release.
 # Uses PyPI Trusted Publishing (OIDC), so no API token is stored in the repo.
 # Configured at https://pypi.org/manage/project/quillmq/settings/publishing/
-# with: owner bha6kar, repo quillmq, workflow publish.yml, environment pypi.
+# with: owner th3jarvis, repo quillmq, workflow publish.yml, environment pypi.
 
 on:
   push:
